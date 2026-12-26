@@ -20,8 +20,7 @@ We’re an independent software studio in Afyonkarahisar, Türkiye, founded by [
 ## Our stack
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-small-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-small-light.svg">
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-dark.svg">
   <img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-light.svg" width="100%" alt="Rust · C# · Swift · TypeScript · React · PostgreSQL">
 </picture>
