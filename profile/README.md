@@ -1,46 +1,36 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/hero-light.svg" width="100%" alt="Piklo Studio — web, native iOS and AI products">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/studio-dark.svg">
+  <img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/studio-light.svg" width="100%" alt="Piklo Studio — Product design &amp; engineering">
 </picture>
 
-**English** · [Türkçe](README.tr.md)
+**English** · [Türkçe](https://github.com/Piklo-Studio/.github/blob/main/profile/README.tr.md)
 
-# Piklo Studio
+We’re an independent software studio in Afyonkarahisar, Türkiye, founded by [Melih Güçlü](https://github.com/melihguclu3). We design, build and maintain web and mobile software for the people who run gyms, studios and restaurants.
 
-An independent design and development studio founded by [Melih Güçlü](https://github.com/melihguclu3). We build web applications, native iOS apps and software for day-to-day business operations, from interface design through backend development and release.
+[Piklo Studio](https://piklos.com/en) · [info@piklos.com](mailto:info@piklos.com)
 
-[Website](https://piklos.com) · [Get in touch](mailto:info@piklos.com) · [Founder](https://github.com/melihguclu3)
+## Our products
 
-## Selected products
+[<img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/sportlive-icon.svg" width="24" height="24" align="middle" alt=""> **SportLive**](https://sportlive.com.tr/) — Gym teams manage memberships, check-ins, classes and payments in one place.
 
-<a href="https://megspor.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/meg-dark.svg"><img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/meg-light.svg" width="32%" alt="MEG Spor"></picture></a> <a href="https://piklos.com/pi-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/pi-dark.svg"><img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/pi-light.svg" width="32%" alt="Pi UI"></picture></a> <a href="https://piklos.com/pi-suite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/restaurant-dark.svg"><img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/restaurant-light.svg" width="32%" alt="Piklo Restaurant"></picture></a>
+[<img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/piresto-icon.png" width="24" height="24" align="middle" alt=""> **Pi Resto**](https://piklos.com/en/pi-suite) — Waiters send orders straight to the kitchen and split the bill at the table.
 
-- **[MEG Spor](https://megspor.com.tr)** — Memberships, classes, payments and staff operations for gyms and Pilates studios.
-- **[Pi UI](https://piklos.com/pi-ui)** — The shared components, design foundations and interface patterns behind our products.
-- **[Piklo Restaurant](https://piklos.com/pi-suite)** — Restaurant software connecting tables, orders, kitchen workflows and payments.
+[<img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/pi-ui.svg" width="24" height="24" align="middle" alt=""> **Pi UI**](https://piklos.com/en/pi-ui) — Our shared library of web and mobile components, from date pickers to sales charts.
 
-## Work with the studio
+## Our stack
 
-**Web & SaaS** · Business dashboards, customer portals and custom web applications.<br>
-**Native iOS** · iPhone apps with Swift and SwiftUI; shared mobile codebases with React Native.<br>
-**Interface design** · Design systems, product interfaces and interactive websites.<br>
-**AI integrations** · Product assistants, document processing and content workflows.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-small-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-small-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/Piklo-Studio/.github/main/assets/stack-light.svg" width="100%" alt="Rust · C# · Swift · TypeScript · React · PostgreSQL">
+</picture>
 
-## Tools we work with
+**Web**  ·  Next.js · React · TypeScript · Tailwind CSS<br>
+**Mobile**  ·  Swift · SwiftUI · React Native · Expo<br>
+**Services**  ·  C# · .NET · ASP.NET Core · Rust · Node.js<br>
+**Data & infrastructure**  ·  PostgreSQL · Redis · Prisma · Docker · Linux
 
-| Area | Technologies |
-| :-- | :-- |
-| Web | Next.js · React · TypeScript · Tailwind CSS |
-| **Native iOS** | **Swift · SwiftUI** |
-| Mobile | React Native · Expo |
-| Backend | Node.js · TypeScript · Rust |
-| Data | PostgreSQL · Redis · Prisma |
-| Infrastructure | Railway · Vercel · Cloudflare |
+## Work with us
 
-### Working with AI
-
-GPT, Claude, Gemini and Kimi for development, research and automation; Adobe Firefly for visual work. We choose the model for the task and review its output through code review, testing and design checks.
-
----
-
-**Let’s talk about your product.** [info@piklos.com](mailto:info@piklos.com) · [piklos.com](https://piklos.com)
+We also build custom dashboards, online stores and native iOS apps, and integrate AI into document workflows. [Tell us what your team needs](mailto:info@piklos.com).
